@@ -1,6 +1,6 @@
 Revision history for Monitoring-Sneck-Checks
 
-0.3.0   ?/?
+0.3.0   2026-11-08/13:45
         - add delay, another check or plugin held as OK until not OK for --delay seconds or --runs
 
 0.2.0   20226-11-11/08:15

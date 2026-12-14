@@ -1,5 +1,8 @@
 Revision history for Monitoring-Sneck-Checks
 
+0.3.0   unreleased
+        - add linux_nic_drops, Linux NIC receive drops by count or percent of packets
+
 0.2.0   20226-11-11/08:15
         - add apparmor, AppArmor enabled with profiles enforcing
         - add auditd, auditing on, with the rules matching a list or a hash

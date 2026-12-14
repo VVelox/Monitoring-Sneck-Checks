@@ -106,6 +106,8 @@ The checks that come with it are...
 
 - ldap :: L<Monitoring::Sneck::Checks::ldap>, a LDAP server binding and searching, needing L<Net::LDAP>.
 
+- linux_nic_drops :: L<Monitoring::Sneck::Checks::linux_nic_drops>, NICs dropping packets on receive, by count or percent.
+
 - linux_ras :: L<Monitoring::Sneck::Checks::linux_ras>, hardware errors rasdaemon has logged.
 
 - listening :: L<Monitoring::Sneck::Checks::listening>, what ports are listened on.

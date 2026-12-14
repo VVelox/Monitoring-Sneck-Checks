@@ -52,6 +52,7 @@ sneck_check --list-checks
 - jails :: FreeBSD jails running, every one in jail.conf if wanted, and vm-bhyve VMs.
 - kernel_modules :: Kernel modules loaded or not, and kept from loading through modprobe.d, as CIS wants.
 - ldap :: A LDAP server binding, anonymously or as a DN, and searching, over LDAPS or StartTLS, with response time. Needs Net::LDAP.
+- linux_nic_drops :: Linux NIC receive drops since the last run, rx_out_of_buffer, rx_discards_phy, and rx_dropped by default, by count or percent of packets.
 - linux_ras :: Hardware errors rasdaemon has logged, memory, PCIe, and machine checks.
 - listening :: Ports being listened on, and optionally nothing else.
 - load :: The load averages, optionally per CPU.

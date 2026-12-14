@@ -1,9 +1,15 @@
 Revision history for Monitoring-Sneck-Checks
 
+<<<<<<< HEAD
 0.3.0   unreleased
         - add linux_nic_drops, Linux NIC receive drops by count or percent of packets
+=======
+0.3.0   2026-11-08/13:45
+        - add delay, another check or plugin held as OK until not OK for --delay seconds or --runs
+>>>>>>> e981f3a0ecc2e8aca75321b9eaadc00299bf510a
 
 0.2.0   20226-11-11/08:15
+        - sneck_check: -h after -- is left for the check after it
         - add apparmor, AppArmor enabled with profiles enforcing
         - add auditd, auditing on, with the rules matching a list or a hash
         - add bond, Linux bonding and FreeBSD lagg members down or not aggregating

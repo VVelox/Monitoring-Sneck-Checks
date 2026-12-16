@@ -47,6 +47,7 @@ sneck_check --list-checks
 - file_handles :: Open files against the system wide limit.
 - file_mode :: The mode, owner, and group of files.
 - freebsd_mca :: Machine check errors FreeBSD has recorded, corrected and uncorrected, by bank and type, such as memory controller or cache.
+- haproxy :: HAProxy backends, the percent of each one's servers down, and backends that must be there, through the stats socket or page.
 - hosts :: /etc/hosts, and names in it mapping to the right address.
 - http :: HTTP and HTTPS, the status, content, XPath, and response time.
 - http_json :: Values in a JSON response, such as a health endpoint.

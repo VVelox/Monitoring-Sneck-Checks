@@ -98,6 +98,8 @@ The checks that come with it are...
 
 - haproxy :: L<Monitoring::Sneck::Checks::haproxy>, HAProxy backends and how many of their servers are down.
 
+- freebsd_uma_failures :: L<Monitoring::Sneck::Checks::freebsd_uma_failures>, kernel memory zones failing allocations.
+
 - hosts :: L<Monitoring::Sneck::Checks::hosts>, /etc/hosts.
 
 - http :: L<Monitoring::Sneck::Checks::http>, HTTP and HTTPS.

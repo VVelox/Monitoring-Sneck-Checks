@@ -96,6 +96,8 @@ The checks that come with it are...
 
 - freebsd_mca :: L<Monitoring::Sneck::Checks::freebsd_mca>, machine check errors FreeBSD has recorded.
 
+- haproxy :: L<Monitoring::Sneck::Checks::haproxy>, HAProxy backends and how many of their servers are down.
+
 - hosts :: L<Monitoring::Sneck::Checks::hosts>, /etc/hosts.
 
 - http :: L<Monitoring::Sneck::Checks::http>, HTTP and HTTPS.

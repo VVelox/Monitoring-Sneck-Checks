@@ -46,6 +46,7 @@ sneck_check --list-checks
 - file_content :: A file being there, or not, with lines that must or must not match regexes, and being executable.
 - file_handles :: Open files against the system wide limit.
 - file_mode :: The mode, owner, and group of files.
+- freebsd_mbufs :: How full FreeBSD's mbuf, cluster, and jumbo cluster zones are, and requests for them denied or delayed since the last run.
 - freebsd_mca :: Machine check errors FreeBSD has recorded, corrected and uncorrected, by bank and type, such as memory controller or cache.
 - hosts :: /etc/hosts, and names in it mapping to the right address.
 - http :: HTTP and HTTPS, the status, content, XPath, and response time.
@@ -99,7 +100,7 @@ Those that look at the host, such as disk, interface, listening, and
 sysctl, work on Linux and FreeBSD, except neighbors, oom, pressure,
 and systemd_failed, which are Linux only, as is procs with
 `--fd-warning` or `--fd-critical`, debsecan, which is Debian only, and
-freebsd_mca, jails, and pkg_audit, which are FreeBSD only.
+freebsd_mbufs, freebsd_mca, jails, and pkg_audit, which are FreeBSD only.
 
 Each check's POD lists its options, such as `perldoc
 Monitoring::Sneck::Checks::http`.

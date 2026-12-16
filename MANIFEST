@@ -24,6 +24,7 @@ lib/Monitoring/Sneck/Checks/file_age.pm
 lib/Monitoring/Sneck/Checks/file_content.pm
 lib/Monitoring/Sneck/Checks/file_handles.pm
 lib/Monitoring/Sneck/Checks/file_mode.pm
+lib/Monitoring/Sneck/Checks/freebsd_mca.pm
 lib/Monitoring/Sneck/Checks/hosts.pm
 lib/Monitoring/Sneck/Checks/http.pm
 lib/Monitoring/Sneck/Checks/http_json.pm
@@ -456,6 +457,7 @@ t/edac.t
 t/dns_sync.t
 t/fail2ban.t
 t/files.t
+t/freebsd_mca.t
 t/hardening.t
 t/host.t
 t/http.t

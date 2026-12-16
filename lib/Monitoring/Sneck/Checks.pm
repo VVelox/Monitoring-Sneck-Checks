@@ -92,6 +92,8 @@ The checks that come with it are...
 
 - file_mode :: L<Monitoring::Sneck::Checks::file_mode>, the mode, owner, and group of files.
 
+- freebsd_mca :: L<Monitoring::Sneck::Checks::freebsd_mca>, machine check errors FreeBSD has recorded.
+
 - hosts :: L<Monitoring::Sneck::Checks::hosts>, /etc/hosts.
 
 - http :: L<Monitoring::Sneck::Checks::http>, HTTP and HTTPS.

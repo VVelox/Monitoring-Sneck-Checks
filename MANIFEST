@@ -46,6 +46,7 @@ lib/Monitoring/Sneck/Checks/load.pm
 lib/Monitoring/Sneck/Checks/log.pm
 lib/Monitoring/Sneck/Checks/mailq.pm
 lib/Monitoring/Sneck/Checks/memory.pm
+lib/Monitoring/Sneck/Checks/mfiutil.pm
 lib/Monitoring/Sneck/Checks/mount.pm
 lib/Monitoring/Sneck/Checks/mtime.pm
 lib/Monitoring/Sneck/Checks/neighbors.pm
@@ -494,6 +495,7 @@ t/local.t
 t/log.t
 t/mailq.t
 t/manifest.t
+t/mfiutil.t
 t/mount.t
 t/network.t
 t/ntp.t

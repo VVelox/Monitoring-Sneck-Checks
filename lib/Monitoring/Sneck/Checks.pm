@@ -136,6 +136,8 @@ The checks that come with it are...
 
 - memory :: L<Monitoring::Sneck::Checks::memory>, how much memory is used.
 
+- mfiutil :: L<Monitoring::Sneck::Checks::mfiutil>, MegaRAID volumes, drives, and batteries.
+
 - mount :: L<Monitoring::Sneck::Checks::mount>, file systems being mounted and writable.
 
 - mtime :: L<Monitoring::Sneck::Checks::mtime>, file mtimes against a time.

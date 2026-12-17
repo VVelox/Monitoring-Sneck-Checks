@@ -27,6 +27,7 @@ lib/Monitoring/Sneck/Checks/file_mode.pm
 lib/Monitoring/Sneck/Checks/freebsd_mbufs.pm
 lib/Monitoring/Sneck/Checks/freebsd_mca.pm
 lib/Monitoring/Sneck/Checks/haproxy.pm
+lib/Monitoring/Sneck/Checks/freebsd_netisr_drops.pm
 lib/Monitoring/Sneck/Checks/freebsd_sesutil.pm
 lib/Monitoring/Sneck/Checks/freebsd_uma_failures.pm
 lib/Monitoring/Sneck/Checks/hosts.pm
@@ -472,6 +473,7 @@ t/files.t
 t/freebsd_mbufs.t
 t/freebsd_mca.t
 t/haproxy.t
+t/freebsd_netisr_drops.t
 t/freebsd_sesutil.t
 t/freebsd_uma_failures.t
 t/hardening.t

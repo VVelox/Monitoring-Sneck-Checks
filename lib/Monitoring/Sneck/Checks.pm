@@ -98,6 +98,8 @@ The checks that come with it are...
 
 - haproxy :: L<Monitoring::Sneck::Checks::haproxy>, HAProxy backends and how many of their servers are down.
 
+- freebsd_netisr_drops :: L<Monitoring::Sneck::Checks::freebsd_netisr_drops>, packets dropped by full netisr queues.
+
 - freebsd_sesutil :: L<Monitoring::Sneck::Checks::freebsd_sesutil>, SES enclosures, their slots, fans, power supplies, and sensors.
 
 - freebsd_uma_failures :: L<Monitoring::Sneck::Checks::freebsd_uma_failures>, kernel memory zones failing allocations.

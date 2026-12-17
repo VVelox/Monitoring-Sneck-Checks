@@ -49,6 +49,7 @@ sneck_check --list-checks
 - freebsd_mbufs :: How full FreeBSD's mbuf, cluster, and jumbo cluster zones are, and requests for them denied or delayed since the last run.
 - freebsd_mca :: Machine check errors FreeBSD has recorded, corrected and uncorrected, by bank and type, such as memory controller or cache.
 - haproxy :: HAProxy backends, the percent of each one's servers down, and backends that must be there, through the stats socket or page.
+- freebsd_netisr_drops :: Packets dropped by full netisr queues since the last run, by protocol.
 - freebsd_sesutil :: SES enclosures through sesutil, drive slots, predicted drive failures, fans, power supplies, and sensors, and drives missing.
 - freebsd_uma_failures :: Kernel memory zones failing allocations since the last run, such as pf states or sockets at their limit, with zones that fail by design left out.
 - hosts :: /etc/hosts, and names in it mapping to the right address.
@@ -104,8 +105,8 @@ Those that look at the host, such as disk, interface, listening, and
 sysctl, work on Linux and FreeBSD, except neighbors, oom, pressure,
 and systemd_failed, which are Linux only, as is procs with
 `--fd-warning` or `--fd-critical`, debsecan, which is Debian only, and
-freebsd_mbufs, freebsd_mca, freebsd_sesutil, freebsd_uma_failures, jails,
-and pkg_audit, which are FreeBSD only.
+freebsd_mbufs, freebsd_mca, freebsd_netisr_drops, freebsd_sesutil,
+freebsd_uma_failures, jails, and pkg_audit, which are FreeBSD only.
 
 Each check's POD lists its options, such as `perldoc
 Monitoring::Sneck::Checks::http`.

@@ -27,6 +27,7 @@ lib/Monitoring/Sneck/Checks/file_mode.pm
 lib/Monitoring/Sneck/Checks/freebsd_mbufs.pm
 lib/Monitoring/Sneck/Checks/freebsd_mca.pm
 lib/Monitoring/Sneck/Checks/haproxy.pm
+lib/Monitoring/Sneck/Checks/freebsd_sesutil.pm
 lib/Monitoring/Sneck/Checks/freebsd_uma_failures.pm
 lib/Monitoring/Sneck/Checks/hosts.pm
 lib/Monitoring/Sneck/Checks/http.pm
@@ -193,6 +194,7 @@ t/data/file_content/logrotate
 t/data/file_content/logrotate_not_executable
 t/data/file_handles/proc/sys/fs/file-nr
 t/data/file_mode/secret
+t/data/freebsd_sesutil/map.json
 t/data/haproxy/backend_down/stat
 t/data/haproxy/garbage/stat
 t/data/haproxy/maint/stat
@@ -470,6 +472,7 @@ t/files.t
 t/freebsd_mbufs.t
 t/freebsd_mca.t
 t/haproxy.t
+t/freebsd_sesutil.t
 t/freebsd_uma_failures.t
 t/hardening.t
 t/host.t

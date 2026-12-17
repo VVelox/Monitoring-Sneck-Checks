@@ -7,6 +7,7 @@ Revision history for Monitoring-Sneck-Checks
         - add freebsd_mbufs, mbuf and cluster zones near their limits, and requests denied or delayed
         - add freebsd_uma_failures, UMA zones failing allocations since the last run
         - add listen_queue, listen queues against their backlog, and overflows, on FreeBSD and Linux
+        - add freebsd_sesutil, SES enclosure elements, predicted drive failures, and missing drives
 
 0.3.0   2026-11-08/13:45
         - add delay, another check or plugin held as OK until not OK for --delay seconds or --runs

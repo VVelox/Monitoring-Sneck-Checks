@@ -10,6 +10,7 @@ Revision history for Monitoring-Sneck-Checks
         - add freebsd_sesutil, SES enclosure elements, predicted drive failures, and missing drives
         - add freebsd_netisr_drops, packets dropped by full netisr queues, by protocol
         - add mfiutil, MegaRAID volumes, drives, and batteries, mfi and mrsas
+        - add mprutil, mpr and mps HBAs, IOC throttling, temperature, PHY links, and drives
 
 0.3.0   2026-11-08/13:45
         - add delay, another check or plugin held as OK until not OK for --delay seconds or --runs

@@ -70,6 +70,7 @@ sneck_check --list-checks
 - memory :: How much memory is used, optionally counting the ZFS ARC as available.
 - mfiutil :: LSI/Broadcom MegaRAID volumes, drives, and batteries through mfiutil, for the mfi and mrsas drivers.
 - mount :: That fstab's file systems are mounted, and not gone read only.
+- mprutil :: LSI/Broadcom SAS HBAs through mprutil and mpsutil, the IOC throttling, temperature, PHYs linked and at full speed, and drives attached.
 - mtime :: Files changed at, before, or after a time, such as binaries older than a known good build.
 - neighbors :: How full the ARP and NDP neighbor tables are, and if they filled since the last run.
 - ntp :: How far the local clock is off from a NTP server.
@@ -107,8 +108,8 @@ sysctl, work on Linux and FreeBSD, except neighbors, oom, pressure,
 and systemd_failed, which are Linux only, as is procs with
 `--fd-warning` or `--fd-critical`, debsecan, which is Debian only, and
 freebsd_mbufs, freebsd_mca, freebsd_netisr_drops, freebsd_sesutil,
-freebsd_uma_failures, jails, mfiutil, and pkg_audit, which are FreeBSD
-only.
+freebsd_uma_failures, jails, mfiutil, mprutil, and pkg_audit, which are
+FreeBSD only.
 
 Each check's POD lists its options, such as `perldoc
 Monitoring::Sneck::Checks::http`.

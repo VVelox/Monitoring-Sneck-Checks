@@ -140,6 +140,8 @@ The checks that come with it are...
 
 - mount :: L<Monitoring::Sneck::Checks::mount>, file systems being mounted and writable.
 
+- mprutil :: L<Monitoring::Sneck::Checks::mprutil>, LSI/Broadcom SAS HBAs, through mprutil and mpsutil.
+
 - mtime :: L<Monitoring::Sneck::Checks::mtime>, file mtimes against a time.
 
 - neighbors :: L<Monitoring::Sneck::Checks::neighbors>, how full the ARP and NDP neighbor tables are.

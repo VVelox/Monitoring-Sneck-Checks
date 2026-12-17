@@ -48,6 +48,7 @@ lib/Monitoring/Sneck/Checks/mailq.pm
 lib/Monitoring/Sneck/Checks/memory.pm
 lib/Monitoring/Sneck/Checks/mfiutil.pm
 lib/Monitoring/Sneck/Checks/mount.pm
+lib/Monitoring/Sneck/Checks/mprutil.pm
 lib/Monitoring/Sneck/Checks/mtime.pm
 lib/Monitoring/Sneck/Checks/neighbors.pm
 lib/Monitoring/Sneck/Checks/ntp.pm
@@ -262,6 +263,8 @@ t/data/mount/fstab.freebsd
 t/data/mount/mount
 t/data/mount/proc/mounts
 t/data/mount/proc_ro/mounts
+t/data/mprutil/adapter
+t/data/mprutil/devices
 t/data/mtime/app
 t/data/packages/pkg
 t/data/packages/status
@@ -497,6 +500,7 @@ t/mailq.t
 t/manifest.t
 t/mfiutil.t
 t/mount.t
+t/mprutil.t
 t/network.t
 t/ntp.t
 t/ping.t

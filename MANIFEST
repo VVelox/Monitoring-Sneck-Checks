@@ -38,6 +38,7 @@ lib/Monitoring/Sneck/Checks/kernel_modules.pm
 lib/Monitoring/Sneck/Checks/ldap.pm
 lib/Monitoring/Sneck/Checks/linux_nic_drops.pm
 lib/Monitoring/Sneck/Checks/linux_ras.pm
+lib/Monitoring/Sneck/Checks/listen_queue.pm
 lib/Monitoring/Sneck/Checks/listening.pm
 lib/Monitoring/Sneck/Checks/load.pm
 lib/Monitoring/Sneck/Checks/log.pm
@@ -483,6 +484,7 @@ t/lib/TestServer.pm
 t/lib/TestTmp.pm
 t/ldap.t
 t/linux_nic_drops.t
+t/listen_queue.t
 t/local.t
 t/log.t
 t/mailq.t

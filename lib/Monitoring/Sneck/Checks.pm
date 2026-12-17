@@ -120,6 +120,8 @@ The checks that come with it are...
 
 - linux_ras :: L<Monitoring::Sneck::Checks::linux_ras>, hardware errors rasdaemon has logged.
 
+- listen_queue :: L<Monitoring::Sneck::Checks::listen_queue>, how full listen queues are, and overflows.
+
 - listening :: L<Monitoring::Sneck::Checks::listening>, what ports are listened on.
 
 - load :: L<Monitoring::Sneck::Checks::load>, the load averages.
